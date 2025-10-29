@@ -1,0 +1,42 @@
+*{
+ margin: 0;
+}
+.header{
+    margin: 50px;
+    padding: 5px;
+}
+.img{
+    width: 100%;
+    border-radius: 20px;
+}
+h1{
+    margin: 50px;
+    font-size: 5rem;
+}
+.section{
+    margin: 50px;
+    font-size: 1.5rem;  
+}
+.h2{
+    font-family: arial;
+    font-size: 3rem;
+    color: rgb(117, 36, 4);
+    margin-bottom: 20px;
+    
+}
+.h3{
+    color: rgb(116, 12, 84);
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+.article{
+    padding: 30px;
+    background-color: rgb(240, 217, 224);
+    border-radius: 20px;
+}
+.p1{
+    margin-bottom: 50px;
+}
+.p2{
+    color: rgb(117, 36, 4);
+}
